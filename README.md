@@ -31,6 +31,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [Remove Stopwords](https://www.tensortonic.com/problems/remove-stopwords?utm_source=github&utm_medium=community&utm_campaign=solutions) | Remove tokens found in a supplied stopword collection while preserving the order of remaining words. |
 | [Sample Variance & Standard Deviation](https://www.tensortonic.com/problems/sample-var-std?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute sample variance and standard deviation with Bessel's correction from a numeric collection. |
 | [Implement Sigmoid in NumPy](https://www.tensortonic.com/problems/sigmoid-numpy?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement a vectorized sigmoid activation in NumPy for scalars, lists, vectors, and matrices, including large positive and negative inputs. |
+| [Word Count Dictionary](https://www.tensortonic.com/problems/word-count-dict?utm_source=github&utm_medium=community&utm_campaign=solutions) | Count token occurrences in text and return a dictionary mapping each distinct word to its frequency. |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/mradityasinghofficial1?utm_source=github&utm_medium=community&utm_campaign=solutions)
 <!-- tensortonic:end -->
